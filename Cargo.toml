@@ -1,0 +1,25 @@
+[package]
+name = "tend-color"
+version = "0.1.0"
+edition = "2021"
+description = "Tag tend sessions with a colored pip. A small tend extension + the file convention tend reads."
+
+[dependencies]
+crossterm = "0.28"
+anyhow = "1"
+dirs = "5"
+
+[dev-dependencies]
+tempfile = "3"
+
+[[bin]]
+name = "tend-color"
+path = "src/bin/tend-color.rs"
+
+[[bin]]
+name = "tend-action-color"
+path = "src/bin/tend-action-color.rs"
+
+[profile.release]
+lto = true
+strip = true
